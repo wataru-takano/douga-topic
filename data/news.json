@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "items": [
+  {
+   "date": "2026-12-02",
+   "r": "海外",
+   "title": "Blackmagic Design DaVinci Resolve 21.2.1",
+   "summary": "",
+   "source": "Newsshooter",
+   "url": "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "r": "海外",
+   "title": "Blackmagic Design Desktop Video 16.6 Update",
+   "summary": "",
+   "source": "Newsshooter",
+   "url": "https://www.newsshooter.com/2026/12/01/blackmagic-design-desktop-video-16-6-update/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "r": "海外",
+   "title": "DaVinci Resolve 21.2.1 Released – Blackmagic Ambisonic Microphone Support, 2,048 Audio Buses and Panasonic V-Log for RW2",
+   "summary": "",
+   "source": "CineD",
+   "url": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "r": "海外",
+   "title": "DaVinci Resolve 21.2.1 Adds Support for Up to 2,048 Audio Bus Channels",
+   "summary": "",
+   "source": "ProVideo Coalition",
+   "url": "https://www.provideocoalition.com/davinci-resolve-21-2-1-update/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "r": "海外",
+   "title": "DaVinci Resolve 21.2.1: new features and fixes",
+   "summary": "",
+   "source": "RedShark News",
+   "url": "https://www.redsharknews.com/davinci-resolve-21-2-1-whats-new",
+   "auto": true
+  },
+  {
+   "date": "2026-12-02",
+   "r": "海外",
+   "title": "Blackmagic Design’s Desktop Video Adds Major Improvements for These DeckLink IP Cards",
+   "summary": "",
+   "source": "No Film School",
+   "url": "https://nofilmschool.com/desktop-video-update-16-6",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "r": "海外",
+   "title": "Blackmagic Desktop Video 16.6 Released – NMOS Fixes, Network Stability and Better A/V Sync for DeckLink IP",
+   "summary": "",
+   "source": "CineD",
+   "url": "https://www.cined.com/blackmagic-desktop-video-16-6-released-nmos-network-fixes-av-sync-decklink-ip/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "r": "海外",
+   "title": "Tool Tip Tuesday for Adobe Premiere: Customize the Video Scope HUD in Color Mode",
+   "summary": "",
+   "source": "ProVideo Coalition",
+   "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-customize-the-video-scope-hud-in-color-mode/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "r": "海外",
+   "title": "Stop Using Half of After Effects: Tips from Emmy-Winning Motion Designer Kyle Hamrick",
+   "summary": "",
+   "source": "ProVideo Coalition",
+   "url": "https://www.provideocoalition.com/stop-using-half-of-after-effects-tips-from-emmy-winning-motion-designer-kyle-hamrick/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-01",
+   "r": "海外",
+   "title": "Blackmagic Releases Desktop Video 16.6 With DeckLink IP Network and Sync Fixes",
+   "summary": "",
+   "source": "ProVideo Coalition",
+   "url": "https://www.provideocoalition.com/blackmagic-desktop-video-16-6-release/",
+   "auto": true
+  },
   {
    "date": "2026-12-01",
    "r": "海外",
