@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
+  {
+   "date": "2026-12-10",
+   "r": "海外",
+   "title": "Maxon updates Autograph & Red Giant",
+   "summary": "",
+   "source": "Newsshooter",
+   "url": "https://www.newsshooter.com/2026/12/09/maxon-updates-autograph-red-giant/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "r": "海外",
+   "title": "Blackmagic RAW Player Gets Support for Panasonic SHX1, Sony FX6, and Apple Media Extensions",
+   "summary": "",
+   "source": "No Film School",
+   "url": "https://nofilmschool.com/blackmagic-raw-player-update-6-1",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "r": "海外",
+   "title": "Blackmagic Video Assist Adds Support for Blackmagic RAW Recording from Sony FX6 Cameras",
+   "summary": "",
+   "source": "No Film School",
+   "url": "https://nofilmschool.com/blackmagic-video-assist-update-3-24",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "r": "海外",
+   "title": "Blackmagic RAW 6.1 gives you native braw import, playback, & full RAW metadata controls directly inside Final Cut Pro for free",
+   "summary": "",
+   "source": "Newsshooter",
+   "url": "https://www.newsshooter.com/2026/12/09/blackmagic-raw-6-1/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-09",
+   "r": "海外",
+   "title": "Blackmagic Video Assist 3.24 Update adds support for Blackmagic RAW recording from Sony FX6",
+   "summary": "",
+   "source": "Newsshooter",
+   "url": "https://www.newsshooter.com/2026/12/08/blackmagic-video-assist-3-24-update-adds-support-for-blackmagic-raw-recording-from-sony-fx6/",
+   "auto": true
+  },
   {
    "date": "2026-12-09",
    "r": "海外",
