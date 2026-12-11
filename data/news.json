@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "items": [
+  {
+   "date": "2026-12-11",
+   "r": "海外",
+   "title": "Instagram Expands Its Video Editing App, Offering Free Cloud Storage",
+   "summary": "",
+   "source": "PetaPixel",
+   "url": "https://petapixel.com/2026/12/11/instagram-expands-its-video-editing-app-offering-free-cloud-storage/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "r": "海外",
+   "title": "Maxon 2027.1: Autograph, Red Giant, Redshift",
+   "summary": "",
+   "source": "RedShark News",
+   "url": "https://www.redsharknews.com/maxon-winter-2026-autograph-red-giant-redshift-2027-1",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "r": "海外",
+   "title": "Why Color Mode in Premiere Rethinks Lift, Gamma, Gain",
+   "summary": "",
+   "source": "No Film School",
+   "url": "https://nofilmschool.com/why-color-mode-in-premiere-rethinks-lift-gamma-gain",
+   "auto": true
+  },
+  {
+   "date": "2026-12-11",
+   "r": "海外",
+   "title": "Maxon’s Winter Release is Here With Improved 2D/3D Workflows and Upgrades for Autograph and Red Giant",
+   "summary": "",
+   "source": "No Film School",
+   "url": "https://nofilmschool.com/maxon-winter-2026-release",
+   "auto": true
+  },
+  {
+   "date": "2026-12-10",
+   "r": "海外",
+   "title": "Light the Render After You Render It: Redshift Passes in After Effects",
+   "summary": "",
+   "source": "ProVideo Coalition",
+   "url": "https://www.provideocoalition.com/light-the-render-after-you-render-it-redshift-passes-in-after-effects/",
+   "auto": true
+  },
   {
    "date": "2026-12-10",
    "r": "海外",
@@ -986,15 +1031,6 @@
    "summary": "",
    "source": "No Film School",
    "url": "https://nofilmschool.com/davinci-resolve-update-21-1-2",
-   "auto": true
-  },
-  {
-   "date": "2026-10-26",
-   "r": "海外",
-   "title": "Blackmagic Design Ethernet Switch 820",
-   "summary": "",
-   "source": "Newsshooter",
-   "url": "https://www.newsshooter.com/2026/10/25/blackmagic-design-ethernet-switch-820/",
    "auto": true
   },
   {
