@@ -2,6 +2,60 @@
  "updated": "2026-12-16",
  "items": [
   {
+   "date": "2026-12-16",
+   "r": "海外",
+   "title": "Blackmagic Camera 3.6 for iOS",
+   "summary": "",
+   "source": "Newsshooter",
+   "url": "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "r": "海外",
+   "title": "The Week in Review: Resolve adds Blackmagic RAW 6.1 and Kodak returns to microfilm",
+   "summary": "",
+   "source": "ProVideo Coalition",
+   "url": "https://www.provideocoalition.com/week-in-review-blackmagic-raw-6-1-kodak-microfilm/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "r": "海外",
+   "title": "Tool Tip Tuesday for Adobe Premiere: Color Mode Keyboard Discoveries (and a Few Remaps)",
+   "summary": "",
+   "source": "ProVideo Coalition",
+   "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-color-mode-keyboard-discoveries-and-a-few-remaps/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "r": "海外",
+   "title": "DaVinci Resolve Gets Support for Blackmagic RAW 6.1 Plus New Scripting API Improvements",
+   "summary": "",
+   "source": "No Film School",
+   "url": "https://nofilmschool.com/davinci-resolve-update-21-2-2",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "r": "国内",
+   "title": "動画編集に適した「NVIDIA Studio認定PC」がGALLERIAから RTX 5060 Ti〜RTX 5080搭載の3モデル Studio Driverを標準搭載",
+   "summary": "",
+   "source": "デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2165306.html",
+   "auto": true
+  },
+  {
+   "date": "2026-12-16",
+   "r": "国内",
+   "title": "RTX Spark搭載ノートPC「ProArt P16/P14」に24GBモデル 49万9,800円から RAW現像や動画編集などに",
+   "summary": "",
+   "source": "デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2165213.html",
+   "auto": true
+  },
+  {
    "date": "2026-12-15",
    "r": "海外",
    "title": "Blackmagic Design DaVinci Resolve 21.2.2",
