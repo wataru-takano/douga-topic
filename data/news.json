@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
+  {
+   "date": "2026-12-18",
+   "r": "国内",
+   "title": "“動画の土台”を自動作成…3,980円の買い切り型編集ソフト ソースネクスト「いきなり動画監督」",
+   "summary": "",
+   "source": "デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2166077.html",
+   "auto": true
+  },
+  {
+   "date": "2026-12-18",
+   "r": "国内",
+   "title": "ネット接続なしでAIが字幕・ナレーションを作成 買い切り型の編集ソフト「MAGIX Photostory Deluxe 2027」",
+   "summary": "",
+   "source": "デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2166055.html",
+   "auto": true
+  },
   {
    "date": "2026-12-18",
    "r": "海外",
@@ -1022,33 +1040,6 @@
    "summary": "",
    "source": "ProVideo Coalition",
    "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-the-default-keys-i-remove/",
-   "auto": true
-  },
-  {
-   "date": "2026-11-03",
-   "r": "海外",
-   "title": "Desert Palms captured with Blackmagic URSA Cine Immersive",
-   "summary": "",
-   "source": "ProVideo Coalition",
-   "url": "https://www.provideocoalition.com/desert-palms-captured-with-blackmagic-ursa-cine-immersive/",
-   "auto": true
-  },
-  {
-   "date": "2026-11-03",
-   "r": "海外",
-   "title": "Adobe Expands Music Options in Premiere Mobile With Major Music Group Partnerships",
-   "summary": "",
-   "source": "No Film School",
-   "url": "https://nofilmschool.com/adobe-premiere-mobile-music",
-   "auto": true
-  },
-  {
-   "date": "2026-11-03",
-   "r": "海外",
-   "title": "Blackmagic Design Rolls Out a Powerful New Capture and Playback Solution With Expanded Connectivity",
-   "summary": "",
-   "source": "No Film School",
-   "url": "https://nofilmschool.com/blackmagic-ultrastudio-express-hd",
    "auto": true
   },
   {
