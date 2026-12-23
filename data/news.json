@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "date": "2026-12-23",
+   "r": "海外",
+   "title": "Tool Tip Tuesday for Adobe Premiere: Gang Source and Program Monitors",
+   "summary": "",
+   "source": "ProVideo Coalition",
+   "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-gang-source-and-program/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "r": "海外",
+   "title": "After Effects Has an Assistant, and It Likes Cleaning Up After Other People",
+   "summary": "",
+   "source": "No Film School",
+   "url": "https://nofilmschool.com/after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people",
+   "auto": true
+  },
+  {
+   "date": "2026-12-23",
+   "r": "海外",
+   "title": "A New Blackmagic Camera Update Improves SMPTE-2110 Support With All Studio Camera Pro Models",
+   "summary": "",
+   "source": "No Film School",
+   "url": "https://nofilmschool.com/blackmagic-camera-update-10-4",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "r": "海外",
+   "title": "Blackmagic Design Blackmagic Camera 10.4 update",
+   "summary": "",
+   "source": "Newsshooter",
+   "url": "https://www.newsshooter.com/2026/12/21/blackmagic-design-blackmagic-camera-10-4-update/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "r": "海外",
+   "title": "After Effects for editors: let the AI Assistant handle the scary parts",
+   "summary": "",
+   "source": "RedShark News",
+   "url": "https://www.redsharknews.com/after-effects-for-editors-let-the-ai-assistant-handle-the-scary-parts",
+   "auto": true
+  },
+  {
+   "date": "2026-12-22",
+   "r": "国内",
+   "title": "6つのAI機能を新搭載した画像編集ソフト「Paintgraphic 6 Pro AI」 買い切り型・7,980円 電線消去や逆光補正をAIで",
+   "summary": "",
+   "source": "デジカメ Watch",
+   "url": "https://dc.watch.impress.co.jp/docs/news/2166880.html",
+   "auto": true
+  },
   {
    "date": "2026-12-22",
    "r": "海外",
@@ -977,24 +1031,6 @@
    "summary": "",
    "source": "No Film School",
    "url": "https://nofilmschool.com/adobe-creators-toolkit-report-2026",
-   "auto": true
-  },
-  {
-   "date": "2026-11-07",
-   "r": "海外",
-   "title": "C7 Adapters Leica M lens mount for Blackmagic URSA Cine LF/65 cameras",
-   "summary": "",
-   "source": "Newsshooter",
-   "url": "https://www.newsshooter.com/2026/11/07/c7-adapters-leica-m-lens-mount-for-blackmagic-ursa-cine-lf-65-cameras/",
-   "auto": true
-  },
-  {
-   "date": "2026-11-07",
-   "r": "海外",
-   "title": "DaVinci Resolve Now Supports Apple’s Brand-New Touchscreen Mac",
-   "summary": "",
-   "source": "PetaPixel",
-   "url": "https://petapixel.com/2026/11/06/davinci-resolve-now-supports-apples-brand-new-touchscreen-mac/",
    "auto": true
   },
   {
