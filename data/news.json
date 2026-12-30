@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "date": "2026-12-30",
+   "r": "海外",
+   "title": "Tool Tip Tuesday for Adobe Premiere: Turn off Auto-update in the Creative Cloud app",
+   "summary": "",
+   "source": "ProVideo Coalition",
+   "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-turn-off-auto-update-in-the-creative-cloud-app/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-30",
+   "r": "海外",
+   "title": "Boris FX releases Vegas Pro 2027.0.2 with GPU export and playback fixes",
+   "summary": "",
+   "source": "ProVideo Coalition",
+   "url": "https://www.provideocoalition.com/vegas-pro-2027-0-2-update/",
+   "auto": true
+  },
+  {
+   "date": "2026-12-29",
+   "r": "海外",
+   "title": "Old-School Video Editor Who Still Uses Scissors Takes on Gen Z",
+   "summary": "",
+   "source": "PetaPixel",
+   "url": "https://petapixel.com/2026/12/29/old-school-video-editor-who-still-uses-scissors-takes-on-gen-z/",
+   "auto": true
+  },
   {
    "date": "2026-12-29",
    "r": "海外",
@@ -897,24 +924,6 @@
     ]
    ],
    "auto": false
-  },
-  {
-   "date": "2026-11-14",
-   "r": "海外",
-   "title": "Bad Interview Audio? Premiere Can Fix That.",
-   "summary": "",
-   "source": "No Film School",
-   "url": "https://nofilmschool.com/bad-interview-audio-premiere-can-fix-that",
-   "auto": true
-  },
-  {
-   "date": "2026-11-14",
-   "r": "海外",
-   "title": "Projective’s Multi-NLE Collaboration and Management Panel Set to Add DaVinci Resolve Integration",
-   "summary": "",
-   "source": "No Film School",
-   "url": "https://nofilmschool.com/strawberry-for-davinci-resolve",
-   "auto": true
   },
   {
    "date": "2026-10-23",
